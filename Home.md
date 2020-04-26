@@ -31,5 +31,5 @@ If user finds acceptable with all the details then he/she can click on BUY butto
 
 ## Success
 
-### After clicking on buy button, users will get order confirmation.
-### After get confirmation, user can return to the dashboard.
+After clicking on buy button, users will get order confirmation.
+After get confirmation, user can return to the dashboard.
