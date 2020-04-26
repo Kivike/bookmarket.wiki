@@ -1,9 +1,9 @@
-Welcome to the bookmarket wiki!
+# Welcome to the bookmarket wiki!
 
-Bookmarket
+## Bookmarket
 This is the bookmarket and bookcollection application where user can make a collection of book that he / she owns as well as sell those book from the marketplace inside the app.
 
-Sample user
+## Sample user
 
 By default there are sample user with follow credentials username: test@mail.com password: 123
 Sample data
@@ -18,15 +18,18 @@ In this view user also gets an option to sell the book in the marketplace. That 
 Selling
 
 Once user clicks on sell option selling view would be provided. User can add necessary details including price that user wants to sell and also book condition and comments can be added.
-Marketplace
+
+## Marketplace
 
 All the books that has been marked as sales are visible in the market place.
 Any registered user can go and buy from marketplace
-Buying
+
+## Buying
 
 User can select books that he/she is interested and check all the book details including condition, price, and comments from the seller.
 If user finds acceptable with all the details then he/she can click on BUY button to purchase the book
-Success
 
-After clicking on buy button, users will get order confirmation.
-After get confirmation, user can return to the dashboard.
+## Success
+
+### After clicking on buy button, users will get order confirmation.
+### After get confirmation, user can return to the dashboard.
